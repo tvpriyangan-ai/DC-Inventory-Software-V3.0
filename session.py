@@ -1,0 +1,2 @@
+CURRENT_USER = ""
+CURRENT_ROLE = ""
